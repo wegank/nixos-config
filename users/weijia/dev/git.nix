@@ -1,6 +1,5 @@
 {
   pkgs,
-  isDarwin,
   owner,
   ...
 }:
@@ -20,7 +19,7 @@
 
     git = {
       enable = true;
-      package = if isDarwin then pkgs.git else pkgs.gitFull;
+      package = pkgs.gitFull;
       settings = {
         user.name = owner.fullName;
         user.email = owner.gitEmail;
