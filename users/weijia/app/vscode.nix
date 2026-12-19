@@ -35,8 +35,6 @@ in
             ++ lib.optionals isDarwin (
               with pkgs.vscode-extensions;
               [
-                # Copilot
-                github.copilot
                 # OCaml
                 ocamllabs.ocaml-platform
                 # Python
