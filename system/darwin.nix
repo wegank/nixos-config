@@ -13,6 +13,7 @@
 
   environment.systemPackages = with pkgs; [
     macaulay2
+    sshuttle
   ];
 
   system.primaryUser = owner.name;
